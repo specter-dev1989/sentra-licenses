@@ -11,13 +11,13 @@
       "license_id": "SENTRA-2026-003",
       "combined_hash": "f99f186bc3ae88a6b95feaa314463a585c21bc70bdaa4267bb7249c09d9adb86",
       "expires": "2027-12-31",
-      "active": true
+      "active": false
     },
     {
       "license_id": "SENTRA-2026-004",
       "combined_hash": "0694906ad57a92709a4d86af49f2ab3fcb03fb650b87925484df06de8c6aaa8d",
       "expires": "2026-12-31",
-      "active": true
+      "active": false
     },
     {
       "license_id": "SENTRA-2026-005",
@@ -35,7 +35,7 @@
       "license_id": "SENTRA-2026-007",
       "combined_hash": "a20d214136067592fb8001e328871ac5bee42f38d0e4bcd4e84e5a11d4652a30",
       "expires": "2027-04-23",
-      "active": true
+      "active": false
     },
     {
       "license_id": "SENTRA-2026-008",
@@ -47,37 +47,37 @@
       "license_id": "SENTRA-2026-009",
       "combined_hash": "24726ad73795f93ba8109b400f83fea194147a3c948cddcd925f424d9d463c77",
       "expires": "2027-05-30",
-      "active": true
+      "active": false
     },
     {
       "license_id": "SENTRA-2026-010",
       "combined_hash": "7389b6185808ce0d20f0d192c863bba359c204c0b0fd596ab4bc9a6f4d033ccf",
       "expires": "2026-12-31",
-      "active": true
+      "active": false
     },
     {
       "license_id": "SENTRA-2026-011",
       "combined_hash": "7f027322453218de08a8732dbc9dccb134e33106774eb39b7c408f3e44708159",
       "expires": "2026-12-31",
-      "active": true
+      "active": false
     },
     {
       "license_id": "SENTRA-2026-012",
       "combined_hash": "7f027322453218de08a8732dbc9dccb134e33106774eb39b7c408f3e44708159",
       "expires": "2026-12-31",
-      "active": true
+      "active": false
     },
     {
       "license_id": "SENTRA-2026-013",
       "combined_hash": "31ad5069a08e85479a772b645714c530a8fe3d2a78be7f83e568cb35dded6f2d",
       "expires": "2027-10-30",
-      "active": true
+      "active": false
     },
     {
       "license_id": "SENTRA-2026-014",
       "combined_hash": "7f69d9927cd06210cf46e2c9a8ea80f475a50b66daa0574dfa0488b9d8f48dd5",
       "expires": "2027-07-15",
-      "active": true
+      "active": false
     },
     {
       "license_id": "SENTRA-2026-015",
@@ -89,7 +89,7 @@
       "license_id": "SENTRA-2026-017",
       "combined_hash": "f584613b192fd9072098873ae07981b70e93441b9d1c977b9f01ccfb36276439",
       "expires": "2027-08-03",
-      "active": true
+      "active": false
     },
     {
       "license_id": "SENTRA-2026-001B",
@@ -101,13 +101,13 @@
       "license_id": "SENTRA-2026-018",
       "combined_hash": "6b207cb2ce9210fc175d858787f98c53e546ca89b7e731ee93cfe6d5145a17c6",
       "expires": "2027-02-01",
-      "active": true
+      "active": false
     },
     {
       "license_id": "SENTRA-2026-019",
       "combined_hash": "59d5a43a1447119f7c3ab1b0945453b0f45ba068a2f5eb4a895ef5e1bee20f13",
       "expires": "2027-11-10",
-      "active": true
+      "active": false
     }
   ],
   "issued_at": "2026-09-09",
