@@ -17,7 +17,7 @@
       "license_id": "SENTRA-2026-004",
       "combined_hash": "0694906ad57a92709a4d86af49f2ab3fcb03fb650b87925484df06de8c6aaa8d",
       "expires": "2026-12-31",
-      "active": false
+      "active": true
     },
     {
       "license_id": "SENTRA-2026-005",
@@ -101,7 +101,7 @@
       "license_id": "SENTRA-2026-018",
       "combined_hash": "6b207cb2ce9210fc175d858787f98c53e546ca89b7e731ee93cfe6d5145a17c6",
       "expires": "2027-02-01",
-      "active": false
+      "active": true
     },
     {
       "license_id": "SENTRA-2026-019",
